@@ -1,0 +1,329 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  font-family: "Sora";
+  src: url("./fonts/Sora-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+}
+
+body {
+color: white;
+  font-family: "Sora", sans-serif;
+   background-color: hsl(0, 0%, 7%);
+}
+
+.universal{
+   max-width: 1440px;
+   width: 100%;
+   margin: 0 auto;
+    background-color: hsl(0, 0%, 7%);
+   padding: 30px 100px;
+   min-height: 100vh;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+
+.logo{
+    display: flex;
+}
+
+.logo h1{
+    font-size: 1.3rem;
+    margin-left: 0.5rem;
+   
+    
+}
+.heading p{
+    margin-left: 2.5rem;
+    font-size: 10px;
+    font-weight: lighter;
+    
+}
+
+.personal-best{
+  
+    display: flex;
+    margin-right: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.personal-best p{
+    font-weight: lighter;
+    margin-left: 0.5rem;
+    
+}
+
+
+.start-screen,
+.test-screen,
+.result-first-test,
+.highscore-smashed,
+.results {
+  display: none;
+}
+
+
+.start-screen.active{
+    display: flex;
+    flex-direction: column;
+}
+
+.test-screen.active{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.info{
+    margin-top: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: lighter;
+}
+
+.difficulty-levels{
+    display: flex;
+  align-items: center;
+    gap: 12px;
+ 
+    
+}
+
+/* INFO KE ANDR JO DATA HAI UNKI FONT WEIGHT BOLD KRNI H*/
+
+
+button{
+    padding: 10px;
+    border-radius: 0.5rem;
+    text-align: center;
+    background-color:  hsl(0, 0%, 7%);
+    color: white;
+    margin: 0px 2px;
+    border: 1px solid white;
+    cursor: pointer;
+
+}
+
+.modes{
+     display: flex;
+  align-items: center;
+    gap: 12px;
+}
+
+button:hover{
+    border-color:  hsl(210, 100%, 65%);
+    color: hsl(210, 100%, 65%);
+}
+
+/* TO DO -> ADD BORDER FOCUS*/
+
+
+.start-container{
+   min-height: 575px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+  
+
+}
+
+.start-container button{
+    background-color:hsl(214, 100%, 55%);
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+
+
+}
+.start-container button:hover{
+     background-color: hsl(210, 100%, 65%);
+     color: white;
+}
+
+
+
+
+
+.parragraph{
+    min-height: 575px;
+}
+
+.test-screen button.restart{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin:0 auto;
+    background-color: hsl(0, 0%, 15%);
+    border-color: hsl(0, 0%, 15%);
+    font-size: 1rem;
+    padding: 12px;
+   
+}
+
+.test-screen button.restart:hover{
+    border-color: hsl(0, 0%, 15%);
+    color: white;
+}
+
+.test-screen button.restart img{
+    margin-left: 10px;
+}
+
+
+
+
+/* TO DO -> ACCURACY AUR TIME KA COLOR */
+
+
+.result-first-test.active , .highscore-smashed.active , .results.active{
+    margin: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: lighter;
+    font-size: 1.1rem;
+}
+
+.result-first-test.active img.tick , .results.active img.tick{
+   
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: hsl(145, 70%, 58%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow:
+    0 0 0 18px hsla(145, 70%, 58%, 0.25),
+    0 0 0 36px hsla(145, 70%, 58%, 0.12);
+}
+
+.result-first-test.active h1 , .highscore-smashed.active h1 , .results.active h1 {
+        margin-top: 60px;
+        margin-bottom: 10px;
+}
+
+.final-score{
+
+    margin: 20px;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    width: 100%;
+}
+
+.score{
+    min-height: 80px;
+   border: 1px solid hsla(0, 0%, 100%, 0.2);
+    padding: 12px 36px;
+    border-radius: 0.4rem;
+}
+.result-first-test.active button , .highscore-smashed.active butto , .results.active button{
+    background-color:white;
+    color: black;
+    font-weight:600;
+    font-size: 16px;
+    align-items: center;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.icon-star{
+    width: 100%;
+    display: flex;
+    justify-content:end;
+    align-items: center;
+}
+
+.claude-star{
+    width: 100%;
+    display: flex;
+    justify-content: left;
+}
+
+.restart-icon{
+    filter:brightness(0);
+    margin-left: 6px;
+}
+
+/* TO DO -> CHANGE THE PERSONAL BEST AT THE HEADER WHEN RESULTS ARE SHOWING*/
+
+.confetti-icon{
+    display: flex;
+    justify-content:flex-end;
+}
+
+.chosen{
+     border-color:  hsl(210, 100%, 65%);
+    color: hsl(210, 100%, 65%);
+}
+
+#time-clock{
+    color: hsl(49, 85%, 70%);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.parragraph {
+
+  max-width: 950px;
+
+  margin: 16px auto  64px;
+
+  min-height: 220px;
+
+  font-size: 32px;
+
+  line-height: 1.6;
+
+  text-align: left;
+
+  white-space: normal;
+
+  overflow-wrap: break-word;
+
+}
+
+
+#parragraph span {
+  color: hsl(240, 3%, 46%);
+}
+
+#parragraph span.correct {
+  color: hsl(140, 63%, 57%)
+}
+
+#parragraph span.wrong {
+  color: hsl(354, 63%, 57%);
+}
+
+#typing-input {
+
+  position: fixed;
+
+  top: -100px;
+
+  left: -100px;
+
+  opacity: 0;
+
+}

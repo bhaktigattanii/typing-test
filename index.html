@@ -1,0 +1,197 @@
+<!--TYPING SPEED TEST -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="universal">
+        <div class="navbar">
+            <div class="heading">
+                <div class="logo">
+                    <img src="logo-small.svg">
+                    <h1>Typing Speed Test</h1>
+                </div>
+                
+                <p>Type as fast as you can in 60 seconds</p>
+            </div>
+
+            <div class="personal-best">
+                <div class="trophy-logo">
+                    <img src="icon-personal-best.svg">
+                </div>
+                <p>Personal best: <span id="personal-best">0 WPM</span></p>
+            </div>
+        </div>
+
+        <div class="start-screen active" id="start-screen"> 
+            <div class="info">
+
+                <p>WPM: O</p>
+                <p>Accuracy:1OO%</p>
+                <p>Time:O:6O</p>
+                <div class="difficulty-levels">
+                    <p>Difficulty:</p>
+                    <div class="level-buttons">
+                        <button>Easy</button>
+                        <button>Medium</button>
+                        <button>Hard</button>
+                    </div>
+                </div>
+
+                <div class="modes">
+                    <p>Mode:</p>
+                    <div class="mode-buttons">
+                        <button>Timed(6Os)</button>
+                        <button>Passage</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="start-container">
+                <button id="start-btn">Start Typing Test</button>
+                <p>Or click the text and start typing</p>
+            </div>
+
+        </div>    
+
+        <div class="test-screen" id="test-screen">
+            <div class="info">
+
+                <p>WPM: <span id="wpm-live">O</span> </p>
+                <p>Accuracy: <span class="accuracy-live" id="accuracy-live">1OO%</span></p>
+                <p>Time: <span id="time-clock">O:6O</span></p>
+                <div class="difficulty-levels">
+                    <p>Difficulty:</p>
+                    <div class="level-buttons">
+                        <button data-difficulty="easy" id="easy-btn">Easy</button>
+                        <button data-difficulty="medium" id="medium-btn">Medium</button>
+                        <button data-difficulty="hard" id="hard-btn">Hard</button>
+                    </div>
+                </div>
+
+                <div class="modes">
+                    <p>Mode:</p>
+                    <div class="mode-buttons">
+                        <button id="timed-mode">Timed(6Os)</button>
+                        <button id="passage-mode">Passage</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="parragraph" id="parragraph">
+                
+            </div>
+            <input id="typing-input" autocomplete="off" autofocus>
+
+
+            <button class="restart" id="restart-testscreen">Restart Test <img src="icon-restart.svg"></button>
+        </div>
+
+        <div class="result-first-test" id="result-first-test">
+
+            <img class="tick" src="icon-completed.svg">
+            <div class="claude-star">
+            <img  src="pattern-star-2.svg">
+            </div>
+            <h1>Baseline Established!</h1>
+            <p>You've set the bar.Now the real challenge begins--time to beat it.</p>
+
+            <div class="final-score">
+                <div class="score">
+                    <p>WPM:</p>
+                    <h2><span id="result-wpm"></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Accuracy:</p>
+                    <h2><span id="result-accuracy" ></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Characters</p>
+                    <h2>
+                        <span id="characters1"></span><span class="characters2"></span>
+                    </h2>
+                </div>
+            </div>
+            <div class="icon-star">
+            <img src ="pattern-star-1.svg">
+            </div>
+            <button id="restart-btn">Beat This Score <img class="restart-icon"  src="icon-restart.svg"></button>
+        </div>
+
+
+        <div class="highscore-smashed" id="highscore-smashed">
+            <img src="icon-new-pb.svg">
+            <h1>High Score Smashed!</h1>
+            <p>You're getting faster.That was incredible typing.</p>
+            <div class="final-score">
+                <div class="score">
+                    <p>WPM:</p>
+                    <h2><span id="result-wpm"></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Accuracy:</p>
+                    <h2><span id="result-accuracy"></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Characters</p>
+                    <h2>
+                        <span id="characters1"></span>/<span class="characters2"></span>
+                    </h2>
+                </div>
+            </div>
+
+            <button  id="restart-btn" >Beat This Score <img class="restart-icon"src="icon-restart.svg"></button>
+            <div class="confetti-icon">
+                <img src="pattern-confetti.svg">
+            </div>
+
+        </div>
+
+        <div class="results" id="results">
+            <img  class="tick" src="icon-completed.svg">
+            <div class="claude-star">
+            <img  src="pattern-star-2.svg">
+            </div>
+            <h1>Test Complete!</h1>
+            <p> Solid run. Keep pushing to beat your high score.</p>
+
+            <div class="final-score">
+                <div class="score">
+                    <p>WPM:</p>
+                    <h2><span id="result-wpm"></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Accuracy:</p>
+                    <h2><span id="result-accuracy"></span></h2>
+                </div>
+
+                <div class="score">
+                    <p>Characters</p>
+                    <h2>
+                        <span id="characters1"></span><span class="characters2"></span>
+                    </h2>
+                </div>
+            </div>
+            <div class="icon-star">
+            <img src ="pattern-star-1.svg">
+            </div>
+            <button  id="restart-btn">Go Again <img class="restart-icon"  src="icon-restart.svg"></button>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
